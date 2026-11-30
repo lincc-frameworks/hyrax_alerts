@@ -32,22 +32,22 @@ data_location = "kafka://kafka-lsst.fink-broker.org:24499/fink_uniform_sample_ls
 primary_id_field = "diaSource_diaSourceId"
 # LSST and Fink schemas defined here: https://lsst.fink-portal.org/schemas
 fields = [
-    "diaSource_ra",
-    "diaSource_dec",
-    "diaSource_psfFlux",
-    "diaSource_psfFluxErr",
-    "diaSource_band",
-    "diaSource_midpointMjdTai"
+    "prvDiaSources_ra",
+    "prvDiaSources_dec",
+    "prvDiaSources_psfFlux",
+    "prvDiaSources_psfFluxErr",
+    "prvDiaSources_band",
+    "prvDiaSources_midpointMjdTai"
 ]
 
 [model]
 name = "HyraxTs2Vec"
 
 [model.HyraxTs2Vec]
-band_field = "diaSource_band"
-time_field = "diaSource_midpointMjdTai"
-flux_field = "diaSource_psfFlux"
-flux_err_field = "diaSource_psfFluxErr"
+band_field = "prvDiaSources_band"
+time_field = "prvDiaSources_midpointMjdTai"
+flux_field = "prvDiaSources_psfFlux"
+flux_err_field = "prvDiaSources_psfFluxErr"
 max_sequence_length = 64
 
 [infer_stream]
