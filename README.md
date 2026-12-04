@@ -17,7 +17,13 @@ Kafka stream ─► consumer ─► pre_filter ─► pre_process ─► model �
 
 ## Installation
 
-hyrax-alerts requires Python 3.11 or later. It isn't on PyPI yet, so install it from GitHub:
+hyrax-alerts requires Python 3.11 or later. It's now on PyPI! You can install it with
+
+```bash
+pip install hyrax-alerts
+```
+
+If that doesn't work for whatever reason, you can also install it from source with
 
 ```bash
 pip install git+https://github.com/lincc-frameworks/hyrax_alerts.git
