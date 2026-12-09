@@ -38,6 +38,11 @@ stats_path = "./feature_stats_day100.npz"
 # point this at a matching .avsc to decode those. false means "no fallback".
 schema_path = false
 
+[hyrax_alerts.consumer.PittGoogleConsumer]
+# Which survey's alerts the Pitt-Google topic carries; this selects how they are decoded.
+# One of the schema names known to the `pittgoogle-client` package, e.g. "lsst" or "ztf".
+schema_name = "lsst"
+
 [hyrax_alerts.consumer.AlerceConsumer]
 # Field carrying the alert's primary identifier. "candid" for ALeRCE's ZTF-era topics.
 id_field = "candid"

@@ -20,6 +20,7 @@ dependencies = [
     "hyrax >= 0.13.1",
     "slack_sdk",
     "fastavro >= 1.13.1",
+    "pittgoogle-client", # Decodes Pitt-Google alerts in PittGoogleConsumer
 ]
 
 [project.urls]
